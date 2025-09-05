@@ -1,0 +1,61 @@
+body{
+    height:300px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.container{
+    width:7px;
+    height:50px;
+    border:2px solid;
+    border-radius: 10px;
+    background-color: black;
+    animation-name: music;
+    animation-iteration-count: infinite;
+}
+.container1{
+    animation-duration: 2s;
+    animation-delay: 1s;
+}
+.container2{
+    animation-duration: 3s;
+    animation-delay: 2s;
+}
+.container3{
+    animation-duration: 2s;
+    animation-delay: 0.3s;
+}
+.container4{
+    animation-duration: 4s;
+    animation-delay: 0.3s;
+}
+.container5{
+    animation-duration: 2s;
+    animation-delay: 0.5s;
+}
+.container6{
+    animation-duration: 6s;
+    animation-delay: 0.4s;
+}
+.container7{
+    animation-duration: 4s;
+    animation-delay: 2s;
+}
+.container8{
+    animation-duration: 3s;
+    animation-delay: 0.4s;
+}
+.container9{
+    animation-duration: 2s;
+    animation-delay: 0.3s;
+}
+@keyframes music {
+    from{
+        transform:scaleY(3);
+    }
+    to{
+        transform:scaleY(0.5);
+    }
+    
+}
